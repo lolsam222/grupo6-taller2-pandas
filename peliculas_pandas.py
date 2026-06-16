@@ -44,8 +44,8 @@ print(df_nuevo.head(10))
 print()
 
 # Exportar a CSV
-df_nuevo.to_csv("peliculas_transformadas.csv", index=False)
-print("✓ Archivo 'peliculas_transformadas.csv' creado\n")
+df_nuevo.to_csv("peliculas_nuevas_columnas.csv", index=False)
+print("✓ Archivo 'peliculas_nuevas_columnas.csv' creado\n")
 
 # ===== 3. ANALIZAR DATOS =====
 print("=" * 60)
