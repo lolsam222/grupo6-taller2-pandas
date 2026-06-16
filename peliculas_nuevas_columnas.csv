@@ -1,0 +1,151 @@
+titulo,genero,calificacion,clasicas,Apreciacion
+The Shawshank Redemption,Drama,9.3,si es clasica,Excelente
+The Godfather,Crimen,9.2,si es clasica,Excelente
+The Dark Knight,Accion,9.0,No es clasica,Excelente
+The Godfather Part II,Crimen,9.0,si es clasica,Excelente
+12 Angry Men,Drama,9.0,si es clasica,Excelente
+The Lord of the Rings The Return of the King,Aventura,9.0,No es clasica,Excelente
+Schindlers List,Drama,9.0,si es clasica,Excelente
+Pulp Fiction,Crimen,8.9,si es clasica,Excelente
+Pixels,Comedia,5.6,No es clasica,Regular
+Norbit,Comedia,4.2,No es clasica,Mala
+The Emoji Movie,Animacion,3.4,No es clasica,Mala
+The Lord of the Rings The Fellowship of the Ring,Aventura,8.9,No es clasica,Excelente
+The Good the Bad and the Ugly,Western,8.8,si es clasica,Excelente
+Forrest Gump,Drama,8.8,si es clasica,Excelente
+Fight Club,Drama,8.8,No es clasica,Excelente
+The Lord of the Rings The Two Towers,Aventura,8.8,No es clasica,Excelente
+Inception,Ciencia Ficcion,8.8,No es clasica,Excelente
+Star Wars Episode V The Empire Strikes Back,Ciencia Ficcion,8.7,si es clasica,Excelente
+The Matrix,Ciencia Ficcion,8.7,No es clasica,Excelente
+Goodfellas,Crimen,8.7,si es clasica,Excelente
+One Flew Over the Cuckoos Nest,Drama,8.7,si es clasica,Excelente
+Se7en,Thriller,8.6,No es clasica,Excelente
+Interstellar,Ciencia Ficcion,8.7,No es clasica,Excelente
+The Silence of the Lambs,Thriller,8.6,si es clasica,Excelente
+Saving Private Ryan,Guerra,8.6,No es clasica,Excelente
+City of God,Crimen,8.6,No es clasica,Excelente
+The Green Mile,Drama,8.6,No es clasica,Excelente
+Life Is Beautiful,Drama,8.6,No es clasica,Excelente
+Terminator 2 Judgment Day,Accion,8.6,si es clasica,Excelente
+Back to the Future,Ciencia Ficcion,8.5,si es clasica,Buena
+Spirited Away,Animacion,8.6,No es clasica,Excelente
+The Pianist,Drama,8.5,No es clasica,Buena
+Parasite,Thriller,8.5,No es clasica,Buena
+Gladiator,Accion,8.5,No es clasica,Buena
+Whiplash,Drama,8.5,No es clasica,Buena
+The Departed,Crimen,8.5,No es clasica,Buena
+The Prestige,Drama,8.5,No es clasica,Buena
+The Lion King,Animacion,8.5,si es clasica,Buena
+National Treasure,Aventura,6.9,No es clasica,Regular
+The Da Vinci Code,Misterio,6.6,No es clasica,Regular
+Angels and Demons,Misterio,6.7,No es clasica,Regular
+World War Z,Terror,7.0,No es clasica,Buena
+I Am Legend,Ciencia Ficcion,7.2,No es clasica,Buena
+War of the Worlds,Ciencia Ficcion,6.5,No es clasica,Regular
+Oblivion,Ciencia Ficcion,7.0,No es clasica,Buena
+Passengers,Ciencia Ficcion,7.0,No es clasica,Buena
+Lucy,Ciencia Ficcion,6.4,No es clasica,Regular
+Memento,Thriller,8.4,No es clasica,Buena
+Apocalypse Now,Guerra,8.4,si es clasica,Buena
+Alien,Ciencia Ficcion,8.4,si es clasica,Buena
+The Shining,Terror,8.4,si es clasica,Buena
+Django Unchained,Western,8.4,No es clasica,Buena
+WALL-E,Animacion,8.4,No es clasica,Buena
+Avengers Infinity War,Accion,8.4,No es clasica,Buena
+Avengers Endgame,Accion,8.4,No es clasica,Buena
+Toy Story,Animacion,8.3,No es clasica,Buena
+Coco,Animacion,8.4,No es clasica,Buena
+Jurassic Park,Aventura,8.2,si es clasica,Buena
+The Truman Show,Drama,8.2,No es clasica,Buena
+Mad Max Fury Road,Accion,8.1,No es clasica,Buena
+Blade Runner 2049,Ciencia Ficcion,8.0,No es clasica,Buena
+The Social Network,Drama,7.8,No es clasica,Buena
+Batman Forever,Accion,5.4,No es clasica,Regular
+Batman and Robin,Accion,3.8,No es clasica,Mala
+The Happening,Thriller,5.0,No es clasica,Regular
+After Earth,Ciencia Ficcion,4.8,No es clasica,Mala
+The Mummy Returns,Aventura,6.4,No es clasica,Regular
+A Quiet Place Part II,Terror,7.2,No es clasica,Buena
+The Conjuring,Terror,7.5,No es clasica,Buena
+The Conjuring 2,Terror,7.3,No es clasica,Buena
+Annabelle,Terror,5.4,No es clasica,Regular
+Annabelle Creation,Terror,6.5,No es clasica,Regular
+Jurassic World Dominion,Aventura,5.6,No es clasica,Regular
+Transformers Revenge of the Fallen,Accion,6.0,No es clasica,Regular
+Transformers The Last Knight,Accion,5.2,No es clasica,Regular
+Venom,Accion,6.6,No es clasica,Regular
+Venom Let There Be Carnage,Accion,5.9,No es clasica,Regular
+The Amazing Spider-Man 2,Accion,6.5,No es clasica,Regular
+Eternals,Accion,6.3,No es clasica,Regular
+Thor The Dark World,Accion,6.7,No es clasica,Regular
+The Last Airbender,Aventura,2.5,No es clasica,Pesima
+2012,Ciencia Ficcion,5.8,No es clasica,Regular
+Moonfall,Ciencia Ficcion,5.1,No es clasica,Regular
+The Day After Tomorrow,Ciencia Ficcion,6.5,No es clasica,Regular
+Godzilla King of the Monsters,Ciencia Ficcion,6.0,No es clasica,Regular
+Pacific Rim,Aventura,6.9,No es clasica,Regular
+Uncharted,Aventura,6.3,No es clasica,Regular
+The Meg,Aventura,5.7,No es clasica,Regular
+San Andreas,Aventura,6.1,No es clasica,Regular
+The Tourist,Romance,6.0,No es clasica,Regular
+Mission Impossible Ghost Protocol,Accion,7.4,No es clasica,Buena
+Mission Impossible Fallout,Accion,7.7,No es clasica,Buena
+Spectre,Accion,6.8,No es clasica,Regular
+No Time to Die,Accion,7.3,No es clasica,Buena
+Valentines Day,Romance,5.7,No es clasica,Regular
+Dear John,Romance,6.3,No es clasica,Regular
+The Vow,Romance,6.8,No es clasica,Regular
+50 Shades of Grey,Romance,3.5,No es clasica,Mala
+27 Dresses,Romance,6.1,No es clasica,Regular
+Ghost Rider,Accion,5.3,No es clasica,Regular
+Fantastic Four,Accion,4.0,No es clasica,Mala
+Green Lantern,Accion,5.5,No es clasica,Regular
+Morbius,Accion,5.1,No es clasica,Regular
+The Expendables 3,Accion,6.1,No es clasica,Regular
+Grown Ups,Comedia,6.0,No es clasica,Regular
+Paul Blart Mall Cop,Comedia,5.3,No es clasica,Regular
+Cars 2,Animacion,6.2,No es clasica,Regular
+Hotel Transylvania,Animacion,7.0,No es clasica,Buena
+Minions,Animacion,6.4,No es clasica,Regular
+Rocky,Drama,8.1,si es clasica,Buena
+Rocky II,Drama,7.3,si es clasica,Buena
+Rocky III,Drama,6.8,si es clasica,Regular
+Rocky IV,Drama,6.9,si es clasica,Regular
+Creed,Drama,7.6,No es clasica,Buena
+Creed II,Drama,7.1,No es clasica,Buena
+Rambo First Blood,Accion,7.7,si es clasica,Buena
+Rambo First Blood Part II,Accion,6.5,si es clasica,Regular
+Rambo III,Accion,5.8,si es clasica,Regular
+John Wick,Accion,7.5,No es clasica,Buena
+John Wick Chapter 2,Accion,7.4,No es clasica,Buena
+John Wick Chapter 3 Parabellum,Accion,7.4,No es clasica,Buena
+John Wick Chapter 4,Accion,7.7,No es clasica,Buena
+Top Gun,Accion,6.9,si es clasica,Regular
+Top Gun Maverick,Accion,8.2,No es clasica,Buena
+Mission Impossible,Accion,7.2,No es clasica,Buena
+Mission Impossible 2,Accion,6.1,No es clasica,Regular
+Mission Impossible III,Accion,6.9,No es clasica,Regular
+Casino Royale,Accion,8.0,No es clasica,Buena
+Quantum of Solace,Accion,6.6,No es clasica,Regular
+Skyfall,Accion,7.8,No es clasica,Buena
+Shrek,Animacion,7.9,No es clasica,Buena
+Shrek 2,Animacion,7.4,No es clasica,Buena
+Shrek the Third,Animacion,6.1,No es clasica,Regular
+Shrek Forever After,Animacion,6.3,No es clasica,Regular
+Finding Nemo,Animacion,8.2,No es clasica,Buena
+Finding Dory,Animacion,7.3,No es clasica,Buena
+Monsters Inc,Animacion,8.1,No es clasica,Buena
+Monsters University,Animacion,7.2,No es clasica,Buena
+Inside Out,Animacion,8.1,No es clasica,Buena
+Inside Out 2,Animacion,7.6,No es clasica,Buena
+Frozen,Animacion,7.4,No es clasica,Buena
+Frozen II,Animacion,6.8,No es clasica,Regular
+Brave,Animacion,7.1,No es clasica,Buena
+A Quiet Place,Terror,7.5,No es clasica,Buena
+Insidious,Terror,6.8,No es clasica,Regular
+Insidious Chapter 2,Terror,6.5,No es clasica,Regular
+Saw,Terror,7.6,No es clasica,Buena
+Saw II,Terror,6.6,No es clasica,Regular
+The Ring,Terror,7.1,No es clasica,Buena
+The Nun,Terror,5.3,No es clasica,Regular
